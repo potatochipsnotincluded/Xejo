@@ -1,7 +1,10 @@
 #pragma once
 
-namespace Core {
+#define TEXT_ADVENTURE_ENGINE_VERSION 0.1f
+#define TEXT_ADVENTURE_ENGINE
 
-	void PrintHelloWorld();
-
-}
+#include "CommandParser.h"
+#include "Item.h"
+#include "Room.h"
+#include "Application.h"
+#include "SaveManager.h"
